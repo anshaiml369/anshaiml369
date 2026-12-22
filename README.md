@@ -20,7 +20,7 @@
 
 > A model that scores well is a claim, not a result.
 
-I'm a freelance AI engineer in India. I studied B.Tech AI & ML at Universal AI University and have applied to the IIT Madras BS in Management and Data Science (entrance exam: 15 March 2027).
+I'm a freelance AI engineer in India. I studied B.Tech AI & ML at Universal AI University (Jul 2025 – Dec 2026) and have applied to the IIT Madras BS in Management and Data Science (entrance exam: 15 March 2027).
 I build deployed AI systems, re-evaluate what they actually do, and write the limitation next to the result.
 
 **Open to** research internships and applied-ML engineering roles where evaluation matters.
