@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>AI / ML engineering</b> · B.Tech AI &amp; ML, Universal AI University (expected 2029)<br>
-  I build machine-learning systems across graphs, language, LLM agents, speech, tabular data and multimodal generation —<br>
+  I build AI systems for voice, LLM agents, graphs and tabular data —<br>
   <i>and then test whether their results hold up.</i>
 </p>
 
@@ -25,29 +25,24 @@ I build deployed AI systems, re-evaluate what they actually do, and write the li
 
 **Open to** research internships and applied-ML engineering roles where evaluation matters.
 
-### Six live systems
+### Four live systems
 
 | Project | Area | What it does | Result | Links |
 |---|---|---|---|---|
-| **GraphMind** | Graph neural networks | Classifies 2,708 research papers into seven topics from their words and citation links. | **0.792** test accuracy · drops to 0.678 when citation links are removed | [demo](https://anshag-graphmind.hf.space/) · [code](https://github.com/anshaiml369/graphmind) |
+| **PagarSaathi** | Voice AI · social impact | Helps a daily-wage worker say what happened, in their own language, and find out how much pay is still owed. The model only tags words; Python does every sum. | Tried in person by **8 workers** at 3 sites · 1,349 tests pass · 69/100 on a live AI run | [demo](https://pagarsaathi.up.railway.app/?mode=scripted) · [video](https://youtu.be/gl4-iW8rMZs) |
 | **Scholaryx** | LLM agents | Sequential multi-agent pipeline that turns a topic into a sourced research report with a self-critique. | **28–43 s** per run · ~$0.002 per run · 5/5 cited URLs found in sources | [demo](https://anshag-scholaryx.hf.space/) · [code](https://github.com/anshaiml369/scholaryx) |
-| **Moodalyx** | NLP · recurrent networks | Predicts which of six emotion labels a short sentence most resembles, with the full distribution. | **0.921** accuracy · 0.880 macro-F1 · 0.048 calibration error | [demo](https://anshag-moodalyx.hf.space/) · [code](https://github.com/anshaiml369/moodalyx) |
+| **GraphMind** | Graph neural networks | Classifies 2,708 research papers into seven topics from their words and citation links. | **0.792** test accuracy · drops to 0.678 when citation links are removed | [demo](https://anshag-graphmind.hf.space/) · [code](https://github.com/anshaiml369/graphmind) |
 | **CreditCompass** | Tabular ML · calibration | Calibrated loan-default probabilities with XGBoost; ranking, calibration and threshold trade-offs. | **0.953** ROC-AUC · 0.910 PR-AUC · 0.052 Brier | [demo](https://anshag-creditcompass.hf.space/) · [code](https://github.com/anshaiml369/creditcompass) |
-| **Verbalyx** | Speech · RAG | Answers questions about what was said in a recording and shows the transcript passages behind every answer. | **4.5%** word error rate on a test meeting · 3/3 questions answered | [demo](https://anshag-verbalyx.hf.space/) · [code](https://github.com/anshaiml369/verbalyx) |
-| **Kalpana** | Multimodal generative AI | Chat that sees and speaks, plus images and video; the model decides by tool calling when to draw or animate. | **1.9 s** chat reply · image in 11.6 s · video in 13.4 s on the live demo, with per-visitor limits | [demo](https://anshag-kalpana.hf.space/) · [code](https://github.com/anshaiml369/kalpana) |
 
-Every figure comes from a re-run or re-evaluation of the shipped model. Each project's README lists its limitations.
-
-**In progress — Aivanta** (Oct 2026 – present): a verified research-to-content platform with two human approval gates. An LLM judge checks every claim against verbatim source quotes; on a held-out set, unsupported claims passed as supported fell from 8 to 2. Not public yet.
+Each project's limitations are listed next to its results on the portfolio. PagarSaathi's source is private.
 
 ### What I work with
 
-**Areas** — graph neural networks · LLM agents · retrieval-augmented generation · speech recognition · multimodal generation · calibration & evaluation
+**Areas** — voice AI · LLM agents · graph neural networks · calibration & evaluation
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="PyTorch Geometric" src="https://img.shields.io/badge/PyTorch%20Geometric-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
-  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
   <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
   <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-1b1915?style=flat-square">
   <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white">
@@ -63,8 +58,10 @@ Every figure comes from a re-run or re-evaluation of the shipped model. Each pro
 - **Industry Outreach Associate** — AI ConnectX · Oct 2026 – present
 - **Member, AI Training Program Vertical** — AI Cell, Universal AI University · 2025–26
 
-### Highlight
+### Highlights
 
+- **Finale shortlist** — India Runs on Voice, Scaler × Wispr (Dec 2026) · with PagarSaathi
+- **1st place** — CodeForge hackathon, Scaler × IIT Roorkee (Nov 2026) · team B.A.P
 - **1st of 24 teams** — internal hackathon for SIH 2026, Universal AI University (Sep 2026) · team Regnum Carya · research & development
 
 ### Interests
