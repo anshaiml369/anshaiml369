@@ -30,9 +30,9 @@ I build deployed AI systems, re-evaluate what they actually do, and write the li
 | Project | Area | What it does | Result | Links |
 |---|---|---|---|---|
 | **PagarSaathi** | Voice AI · social impact | Helps a daily-wage worker say what happened, in their own language, and find out how much pay is still owed. The model only tags words; Python does every sum. | Tried in person by **8 workers** at 3 sites · 1,349 tests pass · 69/100 on a live AI run | [demo](https://pagarsaathi.up.railway.app/?mode=scripted) · [video](https://youtu.be/gl4-iW8rMZs) |
-| **Scholaryx** | LLM agents | Sequential multi-agent pipeline that turns a topic into a sourced research report with a self-critique. | **28–43 s** per run · ~$0.002 per run · 5/5 cited URLs found in sources | [demo](https://anshag-scholaryx.hf.space/) · [code](https://github.com/anshaiml369/scholaryx) |
-| **GraphMind** | Graph neural networks | Classifies 2,708 research papers into seven topics from their words and citation links. | **0.792** test accuracy · drops to 0.678 when citation links are removed | [demo](https://anshag-graphmind.hf.space/) · [code](https://github.com/anshaiml369/graphmind) |
-| **CreditCompass** | Tabular ML · calibration | Calibrated loan-default probabilities with XGBoost; ranking, calibration and threshold trade-offs. | **0.953** ROC-AUC · 0.910 PR-AUC · 0.052 Brier | [demo](https://anshag-creditcompass.hf.space/) · [code](https://github.com/anshaiml369/creditcompass) |
+| **Scholaryx** | LLM agents | Sequential multi-agent pipeline that turns a topic into a sourced research report with a self-critique. | **28–43 s** per run · ~$0.002 per run · 5/5 cited URLs found in sources | [demo](https://scholaryx-production.up.railway.app/) · [code](https://github.com/anshaiml369/scholaryx) |
+| **GraphMind** | Graph neural networks | Classifies 2,708 research papers into seven topics from their words and citation links. | **0.792** test accuracy · drops to 0.678 when citation links are removed | [demo](https://graphmind-production-c865238f.up.railway.app/) · [code](https://github.com/anshaiml369/graphmind) |
+| **CreditCompass** | Tabular ML · calibration | Calibrated loan-default probabilities with XGBoost; ranking, calibration and threshold trade-offs. | **0.953** ROC-AUC · 0.910 PR-AUC · 0.052 Brier | [demo](https://creditcompass-production.up.railway.app/) · [code](https://github.com/anshaiml369/creditcompass) |
 
 Each project's limitations are listed next to its results on the portfolio. PagarSaathi's source is private.
 
@@ -48,7 +48,7 @@ Each project's limitations are listed next to its results on the portfolio. Paga
   <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white">
   <img alt="ONNX" src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face%20Spaces-FFD21E?style=flat-square&logo=huggingface&logoColor=black">
+  <img alt="Railway" src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white">
 </p>
 
 ### Experience
