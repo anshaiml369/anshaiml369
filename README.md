@@ -1,7 +1,7 @@
 <h1 align="center">Ansh Agrawal</h1>
 
 <p align="center">
-  <b>Founder, PagarSaathi</b> · AI Product Manager · AI Automation<br>
+  <b>Founder, PagaarSaathi</b> · AI Product Manager · AI Automation<br>
   I build AI systems for voice, LLM agents, graphs and tabular data —<br>
   <i>and then test whether their results hold up.</i>
 </p>
@@ -20,7 +20,7 @@
 
 > A model that scores well is a claim, not a result.
 
-I'm the founder of PagarSaathi and an AI product manager who also builds (Product Management with Generative & Agentic AI, BITSoM). I'm now building websites, QR-code ordering and restaurant management systems for restaurants in Surat that have none. I studied B.Tech AI & ML at Universal AI University (Jul 2025 – Dec 2026).
+I'm the founder of PagaarSaathi and an AI product manager who also builds (Product Management with Generative & Agentic AI, BITSoM). I'm now building websites, QR-code ordering and restaurant management systems for restaurants in Surat that have none. I studied B.Tech AI & ML at Universal AI University (Jul 2025 – Dec 2026).
 I build deployed AI systems, re-evaluate what they actually do, and write the limitation next to the result.
 
 **Open to** research internships and applied-ML engineering roles where evaluation matters.
@@ -29,12 +29,12 @@ I build deployed AI systems, re-evaluate what they actually do, and write the li
 
 | Project | Area | What it does | Result | Links |
 |---|---|---|---|---|
-| **PagarSaathi** | Voice AI · social impact | Helps a daily-wage worker say what happened, in their own language, and find out how much pay is still owed. The model only tags words; Python does every sum. | Tried in person by **8 workers** at 3 sites · 1,349 tests pass · 69/100 on a live AI run | [demo](https://pagarsaathi.up.railway.app/?mode=scripted) · [video](https://youtu.be/gl4-iW8rMZs) |
+| **PagaarSaathi** | Voice AI · social impact | Helps a daily-wage worker say what happened, in their own language, and find out how much pay is still owed. The model only tags words; Python does every sum. | Tried in person by **8 workers** at 3 sites · 1,349 tests pass · 69/100 on a live AI run | [demo](https://pagarsaathi.up.railway.app/?mode=scripted) · [video](https://youtu.be/gl4-iW8rMZs) |
 | **Scholaryx** | LLM agents | Sequential multi-agent pipeline that turns a topic into a sourced research report with a self-critique. | **28–43 s** per run · ~$0.002 per run · 5/5 cited URLs found in sources | [demo](https://scholaryx-production.up.railway.app/) · [code](https://github.com/anshaiml369/scholaryx) |
 | **GraphMind** | Graph neural networks | Classifies 2,708 research papers into seven topics from their words and citation links. | **0.792** test accuracy · drops to 0.678 when citation links are removed | [demo](https://graphmind-production-c865238f.up.railway.app/) · [code](https://github.com/anshaiml369/graphmind) |
 | **CreditCompass** | Tabular ML · calibration | Calibrated loan-default probabilities with XGBoost; ranking, calibration and threshold trade-offs. | **0.953** ROC-AUC · 0.910 PR-AUC · 0.052 Brier | [demo](https://creditcompass-production.up.railway.app/) · [code](https://github.com/anshaiml369/creditcompass) |
 
-Each project's limitations are listed next to its results on the portfolio. PagarSaathi's source is private.
+Each project's limitations are listed next to its results on the portfolio. PagaarSaathi's source is private.
 
 ### What I work with
 
@@ -60,7 +60,7 @@ Each project's limitations are listed next to its results on the portfolio. Paga
 
 ### Highlights
 
-- **Finale shortlist** — India Runs on Voice, Scaler × Wispr (Dec 2026) · with PagarSaathi
+- **Finale shortlist** — India Runs on Voice, Scaler × Wispr (Dec 2026) · with PagaarSaathi
 - **1st place** — CodeForge hackathon, Scaler × IIT Roorkee (Nov 2026) · team B.A.P
 - **1st of 24 teams** — internal hackathon for SIH 2026, Universal AI University (Sep 2026) · team Regnum Carya
 
